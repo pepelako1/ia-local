@@ -1,0 +1,10 @@
+# Pedidos ficticios — ejercicio educativo para el vídeo de Open WebUI con Qwen local.
+# Todos los datos son inventados: sin personas, empresas ni operaciones reales.
+# Formato por línea: REFERENCIA|FECHA(AAAA-MM-DD)|ESTADO|IMPORTE(con punto decimal)
+# Estados válidos: Pendiente, Enviado, Entregado, Anulado
+# Nota: las referencias conservan sus ceros a la izquierda (p. ej. PED-0007).
+PED-0007|2026-11-03|Pendiente|12.50
+PED-0042|2026-11-05|Pendiente|34.95
+PED-0100|2026-11-08|Anulado|57.20
+PED-0019|2026-11-12|Enviado|23.05
+PED-0250|2026-11-15|Pendiente|18.75

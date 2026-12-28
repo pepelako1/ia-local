@@ -1,0 +1,3 @@
+Lee AGENTS.md y README.md de 02-open-webui. Quiero adaptar esta parte de la práctica a mi equipo. Conectar el chat a Strata en 18352 y abrir 18082 en este PC. Cuenta local la primera vez. Prueba 3 + 2 en existencias, mínimo 8, compra esperada 3. Antes de cambiar nada dime qué puedo reutilizar y qué falta. Dame una prueba y una forma de volver atrás.
+
+Read AGENTS.md and README.en.md in 02-open-webui. I want to adapt this exercise to my setup. Connect the chat to Strata on 18352 and use port 18082 on this PC. First run requires a local account. With 3 + 2 in stock and target 8, buy 3. Before making changes explain what I can reuse and what is missing. Provide a test and rollback.

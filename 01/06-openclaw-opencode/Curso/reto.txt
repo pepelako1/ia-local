@@ -1,0 +1,1 @@
+Usa read para leer stock.csv. Suma tienda y almacen. Calcula cuantas unidades faltan para alcanzar el minimo. Responde solo LAB-referencia-cantidad respetando los ceros.

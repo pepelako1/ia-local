@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "enabled_providers": ["taller"],
+  "provider": {
+    "taller": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Strata local",
+      "options": {
+        "baseURL": "http://127.0.0.1:18352/v1",
+        "apiKey": "{env:STRATA_API_KEY}"
+      },
+      "models": {
+        "qwen4-35b-a3b-compact": {"name": "Qwen4 local"}
+      }
+    }
+  },
+  "model": "taller/qwen4-35b-a3b-compact",
+  "permission": {"*": "ask", "external_directory": "deny", "webfetch": "deny", "websearch": "deny"}
+}

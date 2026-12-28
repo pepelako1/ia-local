@@ -1,0 +1,3 @@
+Lee AGENTS.md y README.md de 01-qwen-strata. Quiero adaptar esta parte de la práctica a mi equipo. Probar Qwen4 en Strata con contexto 32K. No descargues el modelo si ya existe. Comprueba el espacio, el perfil, el puerto 18352 y la VRAM. Valida el catálogo y una respuesta real. Antes de cambiar nada dime qué puedo reutilizar y qué falta. Dame una prueba y una forma de volver atrás.
+
+Read AGENTS.md and README.en.md in 01-qwen-strata. I want to adapt this exercise to my setup. Test Qwen4 on Strata at 32K. Reuse weights. Check disk, profile, port 18352 and VRAM. Verify the catalog and an actual reply. Before making changes explain what I can reuse and what is missing. Provide a test and rollback.

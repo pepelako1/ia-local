@@ -1,0 +1,3 @@
+Lee AGENTS.md y README.md de 07-tailscale. Quiero adaptar esta parte de la práctica a mi equipo. Diseñar acceso privado desde el móvil. Comprueba inicio de sesión, permisos, nombre HTTPS y respuesta del chat. No actives Funnel. Antes de cambiar nada dime qué puedo reutilizar y qué falta. Dame una prueba y una forma de volver atrás.
+
+Read AGENTS.md and README.en.md in 07-tailscale. I want to adapt this exercise to my setup. Plan private mobile access. Verify identity, permissions, HTTPS name and chat response. Keep Funnel off. Before making changes explain what I can reuse and what is missing. Provide a test and rollback.

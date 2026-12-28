@@ -1,0 +1,3 @@
+Lee AGENTS.md y README.md de 06-openclaw-opencode. Quiero adaptar esta parte de la práctica a mi equipo. Configurar el proveedor de OpenCode en una carpeta nueva. No sobrescribas ajustes globales. Prueba el pedido de un cable y revisa permisos antes de conectar OpenClaw. Antes de cambiar nada dime qué puedo reutilizar y qué falta. Dame una prueba y una forma de volver atrás.
+
+Read AGENTS.md and README.en.md in 06-openclaw-opencode. I want to adapt this exercise to my setup. Configure the OpenCode provider in a new directory. Preserve global settings. Test the one-cable order and review permissions before connecting OpenClaw. Before making changes explain what I can reuse and what is missing. Provide a test and rollback.

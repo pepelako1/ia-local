@@ -1,0 +1,8 @@
+Pregunta para el chat de Open WebUI (respuesta corta y verificable):
+
+Se han leído los pedidos del fichero pedidos.txt. Sin contar los pedidos
+anulados, ¿cuál es el importe total exacto y cuántos pedidos siguen en
+estado Pendiente?
+
+Responde en UNA sola línea con este formato exacto, sin explicaciones:
+TOTAL=<importe con dos decimales y coma>€ PENDIENTES=<número>

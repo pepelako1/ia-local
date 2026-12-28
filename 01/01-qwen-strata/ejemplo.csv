@@ -1,0 +1,4 @@
+modelo;primera_visible_s;total_s;salida_tokens;tokens_por_s_total;correcta;fin
+qwen4-35b-a3b-compact;0.4362;0.9639;81;84.03;True;stop
+qwen4-35b-a3b-compact;0.0449;0.5819;81;139.21;True;stop
+qwen4-35b-a3b-compact;0.0414;0.5438;81;148.95;True;stop
