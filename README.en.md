@@ -20,3 +20,9 @@ Expect six passing tests. This uses sample inventory data and requires no AI mod
 4. [Connect privately with Tailscale](01/07-tailscale/README.en.md).
 
 Review scripts and paths before use. The BAT launchers require an existing installation. Ask your assistant to inspect the prerequisites, work on sample files in a fresh directory, request approval before installing software or sharing services, and report which tests it actually ran. Each guide links to its sources. Never share credentials.
+
+## 02 · When is a Glimmer review worth it?
+
+[Watch the video](https://youtu.be/dt7BVrXU7lE) · [Try the exercise](02/README.en.md)
+
+Learn why counting items can miss incorrect answers and how to ask for a second opinion without sharing your entire chat.

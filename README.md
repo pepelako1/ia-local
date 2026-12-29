@@ -30,3 +30,9 @@ Deben pasar seis pruebas con datos ficticios. El ejercicio compara dos versiones
 > Lee la práctica 01 de este repositorio. Revisa antes el equipo, los puertos y las versiones. Explícame qué tengo instalado y qué falta. Trabaja en una carpeta nueva con los datos de ejemplo. Pídeme permiso antes de instalar, descargar modelos o abrir acceso de red. Ejecuta las pruebas e indica qué has podido verificar.
 
 Los archivos BAT son lanzadores para después de la instalación. Revisa las rutas antes de ejecutarlos. Las guías incluyen las fuentes originales. Los tiempos dependen del equipo y de la carga del modelo. No compartas claves ni capturas con datos personales.
+
+## 02 · ¿Cuándo compensa llamar a Glimmer?
+
+[Ver el vídeo](https://youtu.be/dt7BVrXU7lE) · [Abrir la práctica](02/README.md)
+
+Comprueba por qué contar los elementos no basta para validar una respuesta y cómo pedir una segunda opinión sin compartir todo el historial.
