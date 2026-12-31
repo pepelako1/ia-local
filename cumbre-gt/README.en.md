@@ -1,5 +1,7 @@
 # Cumbre GT · A racing game built with local AI
 
+[Watch the tutorial in Spanish](https://youtu.be/3FwtnIog8AU) · [Short](https://youtube.com/shorts/DKUNstI_6d0)
+
 [Download the game and sources](https://raw.githubusercontent.com/pepelako1/ia-local/main/cumbre-gt/Cumbre-GT.zip) · [Español](README.md)
 
 Extract the complete archive. Open CumbreGT/WebGL/index.html in Chrome with WebGL 2 enabled. Select Conducir. Use W to accelerate, A and D to steer, S or space to brake, R to reset and Escape to leave the race. Can you reach all three gates in under 30 seconds?

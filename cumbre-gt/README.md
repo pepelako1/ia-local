@@ -1,5 +1,7 @@
 # Cumbre GT · Un juego de carreras con IA local
 
+[Ver el tutorial completo en YouTube](https://youtu.be/3FwtnIog8AU) · [Short](https://youtube.com/shorts/DKUNstI_6d0)
+
 [**Descarga el juego y todo el código (ZIP, 22 MB)**](https://raw.githubusercontent.com/pepelako1/ia-local/main/cumbre-gt/Cumbre-GT.zip) · [Guía técnica](GUIA.md) · [English](README.en.md)
 
 **¿Puedes cruzar las tres puertas en menos de 30 segundos?**
