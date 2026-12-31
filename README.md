@@ -36,3 +36,5 @@ Los archivos BAT son lanzadores para después de la instalación. Revisa las rut
 [Ver el vídeo](https://youtu.be/dt7BVrXU7lE) · [Abrir la práctica](02/README.md)
 
 Comprueba por qué contar los elementos no basta para validar una respuesta y cómo pedir una segunda opinión sin compartir todo el historial.
+
+## [Cumbre GT · Un juego de carreras con IA local](cumbre-gt/README.md)

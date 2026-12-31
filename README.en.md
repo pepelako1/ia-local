@@ -26,3 +26,5 @@ Review scripts and paths before use. The BAT launchers require an existing insta
 [Watch the video](https://youtu.be/dt7BVrXU7lE) · [Try the exercise](02/README.en.md)
 
 Learn why counting items can miss incorrect answers and how to ask for a second opinion without sharing your entire chat.
+
+## [Cumbre GT · Build a racing game with local AI](cumbre-gt/README.en.md)
